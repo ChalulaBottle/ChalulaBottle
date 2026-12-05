@@ -68,7 +68,7 @@ A soft pulse on the terminal window that tells me an AI agent is done or needs i
 ### ECHO Club
 The home of ECHO, the student cybersecurity club I lead: events, CTF results and member sign up.
 
-<a href="https://echoclub.org"><img src="media/echo-club.png" alt="echoclub.org home page" width="600"></a>
+<a href="https://echoclub.org"><img src="media/echo-club.jpg" alt="echoclub.org home page" width="600"></a>
 
 [echoclub.org](https://echoclub.org)
 
