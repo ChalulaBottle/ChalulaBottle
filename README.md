@@ -20,13 +20,27 @@ Tested in simulation today, with real flights in development.
 
 ---
 
-## Research: Into the Dark
+## Research
+
+My research runs on surveys and interactive pages I build myself, hosted on Super Survey Jellyfish, the free survey platform I run through ECHO Club.
+
+### Into the Dark: public perception vs the reality of the dark web
 
 My honors research on how the public sees the dark web, set against what the data shows. 218 people answered the survey between 30 October and 20 November 2026. The interactive site puts every answer beside empirical data: the FBI's 2025 complaint counts and published dark web research. The field work ran inside Tails virtual machines on my own Proxmox lab.
 
 <a href="https://student-research-surveys.netlify.app/surveys/into-the-dark/explorer/"><img src="media/into-the-dark.gif" alt="Into the Dark interactive explorer: a ring of seven harms with the links between them" width="720"></a>
 
 [Interactive research site](https://student-research-surveys.netlify.app/surveys/into-the-dark/explorer/) · [Take the survey](https://student-research-surveys.netlify.app/surveys/into-the-dark/survey.html)
+
+Submitted to the NCUR 2027 research conference.
+
+### Campus Food Access Survey
+A survey of food access on campus, with results published live as responses come in.
+
+[Live results](https://echoclub.org/cafe-results.html) · [Take the survey](https://echoclub.org/cafe-survey.html)
+
+### A Modern Audit of Conquest: the survival of Tenochtitlan
+My honors history research on how Tenochtitlan survived the Spanish conquest and how Mexica identity changed. An interactive page with the paper, maps, figures and a timeline from 1299 to today is in progress.
 
 ---
 
@@ -84,16 +98,6 @@ Fox is the voice of the fleet. She is a real Chrome extension built on a voice e
 <img src="media/fox-narrator.gif" alt="Fox Narrator: the side panel reads an article aloud, answers a question with a tool call, then the Fox dashboard Say panel" width="720">
 
 Fox is the agent people talk to most. She is not the most capable; that title belongs to the CTF agents and the workflows behind them.
-
----
-
-## What I work with
-
-- AI: local LLMs and open source models, cloud LLMs, AI agents, MCP servers, voice synthesis, YOLO vision on edge boards
-- Code: Python, JavaScript, HTML, CSS, REST APIs
-- Infrastructure: Proxmox, Tailscale, Linux, Windows telemetry with Sysmon, Netlify
-- Research: Tails VMs for dark web research, survey design and open data
-- Flight: PX4 and MAVLink, Gazebo and PX4 SIH simulation
 
 ---
 
