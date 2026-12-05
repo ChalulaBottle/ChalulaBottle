@@ -1,4 +1,4 @@
-<img src="media/banner.svg" alt="Oscar Ortega: cybersecurity, edge AI and agent builds" width="100%">
+<img src="media/banner.gif" alt="Oscar Ortega, cybersecurity, edge AI and agent builds, with the ECHO braille line decoding into Ethical Cybersecurity Hackers Ops beside the ECHO cube" width="100%">
 
 Cybersecurity student and builder in Fort Collins, Colorado. I hold an AAS in Cybersecurity from Front Range Community College and I am working toward a bachelor's in the same field. I build security tools, AI agents and edge AI systems under the name Protocol 973, and I run ECHO Club, a student cybersecurity club that competes in CTF events. My CTF handle is Digital Orukami.
 
@@ -42,9 +42,9 @@ An affordable open source security operations console. It brings endpoint teleme
 ### Auspex
 The touch screen skin for AEGIS, with a radar style sign in and a panel that agents can call and control.
 
-<a href="https://aegis-protocol973.netlify.app"><img src="media/auspex.gif" alt="Auspex radar sign in screen, then the example device views" width="720"></a>
+<a href="https://aegis-protocol973.netlify.app/auspex"><img src="media/auspex.gif" alt="Auspex radar sign in screen, then the example device views" width="720"></a>
 
-Shown in the Auspex beta section of the AEGIS site.
+[Auspex on the AEGIS site](https://aegis-protocol973.netlify.app/auspex)
 
 ### Super Survey Jellyfish
 A free platform where students host anonymous research surveys and publish the results as open data sets.
@@ -71,6 +71,17 @@ The home of ECHO, the student cybersecurity club I lead: events, CTF results and
 <a href="https://echoclub.org"><img src="media/echo-club.png" alt="echoclub.org home page" width="600"></a>
 
 [echoclub.org](https://echoclub.org)
+
+---
+
+## The agent fleet
+
+Behind these projects runs a fleet of AI agents spread across my lab machines on a private Tailscale mesh. More than five of them work our CTF server through Slack. During a live event they split the challenges, hand off work in the channel and file every solve into a shared database, which makes for a very interesting show. A bot wakes any agent that is asleep when someone calls it, a shared CTF library gives every agent the same searchable notes, and a containerized security lab gives them a place to work that stays separate from the machines it runs on. The agents run on local models and the Ollama suite, with Claude where it fits, and each one gets only the access it needs.
+
+### Fox Narrator
+Fox is the voice of the fleet. She is a real Chrome extension built on a voice engine loop: she hears, speaks in a voice I designed with real voice synthesis, and takes touch control, voice commands and wake activation, with camera recognition in design. She switches between agents and models, from Qwen3-32B on two local Intel Arc B60 GPUs to Inkling, the Ollama suite and Claude, and she can search the web, read tabs and files aloud and query the CTF library.
+
+Fox is the agent people talk to most. She is not the most capable; that title belongs to the CTF agents and the workflows behind them.
 
 ---
 
