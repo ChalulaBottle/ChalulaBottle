@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Oscar Ortega</title>
+  <desc id="d">Cybersecurity, edge AI and agent builds. A pulse line draws in under the name while a radar sweeps on the right.</desc>
+  <style>
+    .name { font: 400 64px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #eef3f2; letter-spacing: 0.5px; }
+    .line { font: 400 24px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #8d9c9a; }
+    .ring { fill: none; stroke: #35e0c0; stroke-opacity: 0.22; stroke-width: 1.5; }
+    .cross { stroke: #35e0c0; stroke-opacity: 0.12; stroke-width: 1; }
+    .base { stroke: #35e0c0; stroke-opacity: 0.12; stroke-width: 1.5; }
+    .pulse { fill: none; stroke: #35e0c0; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
+             stroke-dasharray: 1000; stroke-dashoffset: 0; animation: draw 10s ease-in-out infinite; }
+    .sweep { transform-box: view-box; transform-origin: 1030px 150px; animation: spin 5s linear infinite; }
+    .wedge { fill: #35e0c0; fill-opacity: 0.10; }
+    .arm { stroke: #35e0c0; stroke-width: 2; stroke-linecap: round; }
+    .blip { fill: #35e0c0; opacity: 0.7; animation: ping 5s linear infinite; }
+    .b1 { animation-delay: -4.306s; }
+    .b2 { animation-delay: -2.222s; }
+    .b3 { animation-delay: -0.764s; }
+    .core { fill: #35e0c0; }
+    @keyframes draw {
+      0%   { stroke-dashoffset: 1000; opacity: 1; }
+      45%  { stroke-dashoffset: 0;    opacity: 1; }
+      82%  { stroke-dashoffset: 0;    opacity: 1; }
+      96%  { stroke-dashoffset: 0;    opacity: 0; }
+      100% { stroke-dashoffset: 1000; opacity: 0; }
+    }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes ping {
+      0%   { opacity: 1; }
+      55%  { opacity: 0.08; }
+      100% { opacity: 0.08; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .sweep, .blip { animation: none; }
+    }
+  </style>
+
+  <rect width="1200" height="300" fill="#0a0e10"/>
+
+  <text class="name" x="72" y="136">Oscar Ortega</text>
+  <text class="line" x="74" y="182">Cybersecurity, edge AI and agent builds</text>
+
+  <line class="base" x1="72" y1="238" x2="860" y2="238"/>
+  <path class="pulse" pathLength="1000"
+        d="M72 238 H286 l8 -7 l8 7 H330 l7 -30 l9 52 l7 -34 l6 12 H520 l8 -7 l8 7 H612 l7 -24 l9 40 l7 -16 H760 l8 -6 l8 6 H860"/>
+
+  <circle class="ring" cx="1030" cy="150" r="110"/>
+  <circle class="ring" cx="1030" cy="150" r="73"/>
+  <circle class="ring" cx="1030" cy="150" r="37"/>
+  <line class="cross" x1="920" y1="150" x2="1140" y2="150"/>
+  <line class="cross" x1="1030" y1="40" x2="1030" y2="260"/>
+
+  <circle class="blip b1" cx="1083.6" cy="105.0" r="3.5"/>
+  <circle class="blip b2" cx="999.2" cy="234.6" r="3.5"/>
+  <circle class="blip b3" cx="989.0" cy="121.3" r="3.5"/>
+
+  <g class="sweep">
+    <path class="wedge" d="M1030 150 L1030 40 A110 110 0 0 0 975 54.74 Z"/>
+    <line class="arm" x1="1030" y1="150" x2="1030" y2="40"/>
+  </g>
+  <circle class="core" cx="1030" cy="150" r="3"/>
+</svg>

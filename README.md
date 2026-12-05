@@ -1,8 +1,6 @@
-# Oscar Ortega
+<img src="media/banner.svg" alt="Oscar Ortega: cybersecurity, edge AI and agent builds" width="100%">
 
-Cybersecurity student and builder in Fort Collins, Colorado. I hold an AAS in Cybersecurity from Front Range Community College and I am working toward a bachelor's in the same field. I build security tools, AI agents and edge AI systems under the name Protocol 973, and I run ECHO Club, a student cybersecurity club that competes in CTF events.
-
-What I work with: Python, MCP servers, REST APIs, local and cloud LLMs, PX4 and MAVLink, Windows telemetry, Linux, Proxmox, Netlify.
+Cybersecurity student and builder in Fort Collins, Colorado. I hold an AAS in Cybersecurity from Front Range Community College and I am working toward a bachelor's in the same field. I build security tools, AI agents and edge AI systems under the name Protocol 973, and I run ECHO Club, a student cybersecurity club that competes in CTF events. My CTF handle is Digital Orukami.
 
 [Resume](https://github.com/ChalulaBottle/resume/blob/main/Ortega_Oscar_Resume.pdf) · [echoclub.org](https://echoclub.org) · [LinkedIn](https://linkedin.com/in/orukami)
 
@@ -10,7 +8,7 @@ What I work with: Python, MCP servers, REST APIs, local and cloud LLMs, PX4 and 
 
 ## Featured: Shadow Link
 
-Edge AI that finds drones in the sky, tracks them and flies an autopilot drone to a safe holding distance. A small YOLO detector and tracker run on the edge board. Guidance talks to PX4 over MAVLink. Behind it, MCP servers and APIs on my main machines run the simulations, train the models and feed results back to the fleet.
+AI edge technology that mirrors evasive drones for recon and the extraction of drone tech. It works with a mobile land unit that serves as a central hive mind, linking every edge unit in the field. A small YOLO detector and tracker run on the edge board. Guidance talks to PX4 over MAVLink. Behind it, MCP servers and APIs on my main machines run the simulations, train the models and feed results back to the fleet.
 
 Tested in simulation today, with real flights in development.
 
@@ -22,35 +20,50 @@ Tested in simulation today, with real flights in development.
 
 ---
 
+## Research: Into the Dark
+
+My honors research on how the public sees the dark web, set against what the data shows. 218 people answered the survey between 30 October and 20 November 2026. The interactive site puts every answer beside empirical data: the FBI's 2025 complaint counts and published dark web research. The field work ran inside Tails virtual machines on my own Proxmox lab.
+
+<a href="https://student-research-surveys.netlify.app/surveys/into-the-dark/explorer/"><img src="media/into-the-dark.gif" alt="Into the Dark interactive explorer: a ring of seven harms with the links between them" width="720"></a>
+
+[Interactive research site](https://student-research-surveys.netlify.app/surveys/into-the-dark/explorer/) · [Take the survey](https://student-research-surveys.netlify.app/surveys/into-the-dark/survey.html)
+
+---
+
 ## Projects
 
 ### AEGIS
 An affordable open source security operations console. It brings endpoint telemetry, packet capture, network scanning, threat intel APIs and an AI analyst into one dashboard, so anyone can learn by defending their own network.
 
-<a href="https://aegis-protocol973.netlify.app"><img src="media/aegis.png" alt="AEGIS landing page" width="600"></a>
+<a href="https://aegis-protocol973.netlify.app"><img src="media/aegis-deeproot.gif" alt="AEGIS DeepRoot dashboard in demo mode: the live Sysmon event stream and an event detail card opening" width="720"></a>
 
 [aegis-protocol973.netlify.app](https://aegis-protocol973.netlify.app)
 
 ### Auspex
 The touch screen skin for AEGIS, with a radar style sign in and a panel that agents can call and control.
 
-<a href="https://aegis-protocol973.netlify.app"><img src="media/auspex.png" alt="Auspex sign in screen" width="600"></a>
+<a href="https://aegis-protocol973.netlify.app"><img src="media/auspex.gif" alt="Auspex radar sign in screen, then the example device views" width="720"></a>
 
 Shown in the Auspex beta section of the AEGIS site.
 
 ### Super Survey Jellyfish
 A free platform where students host anonymous research surveys and publish the results as open data sets.
 
-<a href="https://superjellyfish.netlify.app"><img src="media/super-survey-jellyfish.png" alt="Super Survey Jellyfish home page" width="600"></a>
+<a href="https://superjellyfish.netlify.app"><img src="media/surveys.gif" alt="Super Survey Jellyfish: the home page, the open surveys and a results page with charts" width="720"></a>
 
 [superjellyfish.netlify.app](https://superjellyfish.netlify.app)
 
 ### ECHO_LabDaemon
 A four inch desk screen that shows how much Claude Code usage is left, driven by a small tray app over Bluetooth. Open source.
 
-<a href="https://chalulabottle.github.io/ECHO_LabDaemon/"><img src="media/labdaemon.png" alt="ECHO_LabDaemon project page" width="600"></a>
+<a href="https://chalulabottle.github.io/ECHO_LabDaemon/"><img src="media/labdaemon.gif" alt="ECHO_LabDaemon screen: Claude Code usage, splash animations, a page and a notification from the LabDaemon Engine" width="720"></a>
 
 [Project page](https://chalulabottle.github.io/ECHO_LabDaemon/) · [Repository](https://github.com/ChalulaBottle/ECHO_LabDaemon)
+
+### Luz
+A soft amber pulse on the terminal window that tells me an AI agent is done or needs input, on Windows and Linux.
+
+<img src="media/luz.gif" alt="Luz: the terminal border glows amber when an agent finishes" width="720">
 
 ### ECHO Club
 The home of ECHO, the student cybersecurity club I lead: events, CTF results and member sign up.
@@ -58,3 +71,39 @@ The home of ECHO, the student cybersecurity club I lead: events, CTF results and
 <a href="https://echoclub.org"><img src="media/echo-club.png" alt="echoclub.org home page" width="600"></a>
 
 [echoclub.org](https://echoclub.org)
+
+---
+
+## What I work with
+
+- AI: local LLMs and open source models, cloud LLMs, AI agents, MCP servers, voice synthesis, YOLO vision on edge boards
+- Code: Python, JavaScript, HTML, CSS, REST APIs
+- Infrastructure: Proxmox, Tailscale, Linux, Windows telemetry with Sysmon, Netlify
+- Research: Tails VMs for dark web research, survey design and open data
+- Flight: PX4 and MAVLink, Gazebo and PX4 SIH simulation
+
+---
+
+## CTF and certification
+
+I compete as Digital Orukami with ECHO Club.
+
+- [ACE-T certification write ups](https://echoclub.org/blog-acet-writeups.html)
+- [ECHO Club on CTFtime](https://ctftime.org/team/438173)
+- [ECHO Club on Hack The Box](https://ctf.hackthebox.com/team/overview/280145)
+
+---
+
+## Blog
+
+Write ups and build notes on [echoclub.org](https://echoclub.org/blog.html):
+
+- [Underdogs (Wolves): FRCC at the University Level](https://echoclub.org/blog-cyberhawks-finals.html)
+- [The CyberHawks Quals Write Ups](https://echoclub.org/blog-cyberhawks-writeups.html)
+- [H7CTF 2026 Quals: The Complete Write Up](https://echoclub.org/blog-h7ctf-2026-quals.html)
+- [boroCTF 2026: The Complete Write Up](https://echoclub.org/blog-boroctf-2026.html)
+- [BrunnerCTF 2026: Three Solves Worth Writing Down](https://echoclub.org/blog-brunnerctf-2026-three-solves.html)
+- [Enumerate to Escalate: A Two Stage Web Chain](https://echoclub.org/blog-enumerate-to-escalate.html)
+- [Fox Chose Its Name, Then Outgrew Its Hardware](https://echoclub.org/blog-fox-pumba.html)
+- [Meet the ECHO creature](https://echoclub.org/blog-clawdmeter-echo-edition.html)
+- [All posts](https://echoclub.org/blog.html)
