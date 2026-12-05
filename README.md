@@ -56,7 +56,7 @@ A free platform where students host anonymous research surveys and publish the r
 ### ECHO_LabDaemon
 A four inch desk screen that shows how much Claude Code usage is left, driven by a small tray app over Bluetooth. Open source.
 
-<a href="https://chalulabottle.github.io/ECHO_LabDaemon/"><img src="media/labdaemon.gif" alt="ECHO_LabDaemon screen: Claude Code usage, splash animations, a page and a notification from the LabDaemon Engine" width="720"></a>
+<a href="https://chalulabottle.github.io/ECHO_LabDaemon/"><img src="media/labdaemon.gif" alt="ECHO_LabDaemon screen: the ECHO usage screen, then ECHO creature animations including SSH, summon, double coffee, kaiju, acrobat, moonwalk, rave bunny and terminal glow" width="720"></a>
 
 [Project page](https://chalulabottle.github.io/ECHO_LabDaemon/) · [Repository](https://github.com/ChalulaBottle/ECHO_LabDaemon)
 
