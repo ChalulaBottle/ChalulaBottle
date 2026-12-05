@@ -61,7 +61,7 @@ A four inch desk screen that shows how much Claude Code usage is left, driven by
 [Project page](https://chalulabottle.github.io/ECHO_LabDaemon/) · [Repository](https://github.com/ChalulaBottle/ECHO_LabDaemon)
 
 ### Luz
-A soft pulse on the terminal window that tells me an AI agent is done or needs input, on Windows and Linux. Each agent session gets its own call sign, with its own colour, breathing rhythm and sound, so I can tell which agent finished without looking; the tray menu turns sounds and events on or off and sets the style when an agent is done.
+A soft pulse on the terminal window that tells me an AI agent is done or needs input, on Windows and Linux. Each agent session gets its own call sign, with its own colour, breathing rhythm and sound, so I can tell which agent finished without looking; the tray menu turns sounds and events on or off and sets the style when an agent is done. Every sound is animal friendly: soft, quiet clicks kept under 700 Hz, with no beeps or sharp tones, so they never disturb our little friends who share the space.
 
 <img src="media/luz.gif" alt="Luz: the breath ring logo, call sign colours, the sound and event options, and four agent windows each glowing in their own colour" width="720">
 
