@@ -81,6 +81,8 @@ Behind these projects runs a fleet of AI agents spread across my lab machines on
 ### Fox Narrator
 Fox is the voice of the fleet. She is a real Chrome extension built on a voice engine loop: she hears, speaks in a voice I designed with real voice synthesis, and takes touch control, voice commands and wake activation, with camera recognition in design. She switches between agents and models, from Qwen3-32B on two local Intel Arc B60 GPUs to Inkling, the Ollama suite and Claude, and she can search the web, read tabs and files aloud and query the CTF library.
 
+<img src="media/fox-narrator.gif" alt="Fox Narrator: the side panel reads an article aloud, answers a question with a tool call, then the Fox dashboard Say panel" width="720">
+
 Fox is the agent people talk to most. She is not the most capable; that title belongs to the CTF agents and the workflows behind them.
 
 ---
