@@ -30,7 +30,7 @@ My honors research on how the public sees the dark web, set against what the dat
 
 <a href="https://student-research-surveys.netlify.app/surveys/into-the-dark/explorer/"><img src="media/into-the-dark.gif" alt="Into the Dark interactive explorer: a ring of seven harms with the links between them" width="720"></a>
 
-[Interactive research site](https://student-research-surveys.netlify.app/surveys/into-the-dark/explorer/) · [Take the survey](https://student-research-surveys.netlify.app/surveys/into-the-dark/survey.html)
+[Interactive research site](https://student-research-surveys.netlify.app/surveys/into-the-dark/explorer/) · [Results](https://student-research-surveys.netlify.app/surveys/into-the-dark/results-harvest.html) · [Data and files](https://student-research-surveys.netlify.app/surveys/into-the-dark/data.html) · [Take the survey](https://student-research-surveys.netlify.app/surveys/into-the-dark/survey.html)
 
 Submitted to the NCUR 2027 research conference.
 
