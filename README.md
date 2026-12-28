@@ -74,6 +74,13 @@ A four inch desk screen that shows how much Claude Code usage is left, driven by
 
 [Project page](https://chalulabottle.github.io/ECHO_LabDaemon/) · [Repository](https://github.com/ChalulaBottle/ECHO_LabDaemon)
 
+### The control hub
+A personal Protocol 973 project: a retro desk console for running my lab machines by hand. The first machine is the turntable for a 3D scanner. I set the job, and the console counts down, shows the time left and turns the motor, by cable or by radio. I designed the consoles for 3D printing, and the main body and the left console are printed. This is a really fun and personal project that I will use daily.
+
+<a href="https://aegis-protocol973.netlify.app/gadgets"><img src="media/control-hub.gif" alt="3D model of two bone coloured desk consoles side by side. The left one has a green 4 inch screen, a blue text screen, an amber knob, a joystick and rows of switches. The right one has a smaller screen, a camera, two speakers, two joysticks and a knob." width="720"></a>
+
+[The control hub on the Protocol 973 site](https://aegis-protocol973.netlify.app/gadgets)
+
 ### Luz
 A soft pulse on the terminal window that tells me an AI agent is done or needs input, on Windows and Linux. Each agent session gets its own call sign, with its own colour, breathing rhythm and sound, so I can tell which agent finished without looking; the tray menu turns sounds and events on or off and sets the style when an agent is done. Every sound is animal friendly: soft, quiet clicks kept under 700 Hz, with no beeps or sharp tones, so they never disturb our little friends who share the space.
 
